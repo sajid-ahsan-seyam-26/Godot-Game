@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="Inv" load_steps=15 format=3 uid="uid://c534d4xo7m70p"]
+
+[ext_resource type="Script" path="res://script/Inv_slot.gd" id="2_3cohd"]
+[ext_resource type="Script" path="res://inventory/inventory.gd" id="3_qpyjk"]
+
+[sub_resource type="Resource" id="Resource_oknxl"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_qpt41"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_urjjl"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_llod4"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_sicda"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_wstr7"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_3755l"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_nmp1n"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_ajg83"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_etukm"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_t1i1h"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[sub_resource type="Resource" id="Resource_18arg"]
+script = ExtResource("2_3cohd")
+amount = 0
+
+[resource]
+script = ExtResource("3_qpyjk")
+slots = Array[ExtResource("2_3cohd")]([SubResource("Resource_oknxl"), SubResource("Resource_qpt41"), SubResource("Resource_urjjl"), SubResource("Resource_llod4"), SubResource("Resource_sicda"), SubResource("Resource_wstr7"), SubResource("Resource_3755l"), SubResource("Resource_nmp1n"), SubResource("Resource_ajg83"), SubResource("Resource_etukm"), SubResource("Resource_t1i1h"), SubResource("Resource_18arg")])

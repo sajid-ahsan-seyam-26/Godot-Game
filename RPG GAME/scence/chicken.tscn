@@ -1,0 +1,45 @@
+[gd_scene load_steps=7 format=3 uid="uid://by5p7gs7tvgu"]
+
+[ext_resource type="Texture2D" uid="uid://bl06uc7fxguv" path="res://art/Cute_Fantasy_Free/Animals/Chicken/Chicken.png" id="1_c8c2e"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b17o3"]
+atlas = ExtResource("1_c8c2e")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2qv21"]
+atlas = ExtResource("1_c8c2e")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhslf"]
+atlas = ExtResource("1_c8c2e")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0o1kg"]
+atlas = ExtResource("1_c8c2e")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_17max"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b17o3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2qv21")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qhslf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0o1kg")
+}],
+"loop": true,
+"name": &"chicken",
+"speed": 5.0
+}]
+
+[node name="chicken" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_17max")
+animation = &"chicken"
+autoplay = "chicken"
+frame_progress = 0.746456

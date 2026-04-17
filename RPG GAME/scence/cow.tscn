@@ -1,0 +1,45 @@
+[gd_scene load_steps=7 format=3 uid="uid://i4nbb4griv4o"]
+
+[ext_resource type="Texture2D" uid="uid://6i05sj16haav" path="res://art/Cute_Fantasy_Free/Animals/Cow/Cow.png" id="1_cmqe5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8s358"]
+atlas = ExtResource("1_cmqe5")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ims1"]
+atlas = ExtResource("1_cmqe5")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_11obc"]
+atlas = ExtResource("1_cmqe5")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vy4k0"]
+atlas = ExtResource("1_cmqe5")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6s10f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8s358")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ims1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_11obc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vy4k0")
+}],
+"loop": true,
+"name": &"cow",
+"speed": 3.0
+}]
+
+[node name="cow" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_6s10f")
+animation = &"cow"
+autoplay = "cow"
+frame_progress = 0.194645

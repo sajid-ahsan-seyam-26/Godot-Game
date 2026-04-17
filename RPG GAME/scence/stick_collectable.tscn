@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://4k3svryc3uq5"]
+
+[ext_resource type="Script" path="res://script/stick_collectable.gd" id="1_fsq1u"]
+[ext_resource type="Texture2D" uid="uid://c70gsc3n163f3" path="res://environment/stick-icon.png" id="1_gjc3h"]
+[ext_resource type="Resource" uid="uid://biax5m65qb2yw" path="res://inventory/items/stick.tres" id="2_3xv1v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_invb3"]
+radius = 11.0
+
+[node name="stick_collectable" type="StaticBody2D"]
+script = ExtResource("1_fsq1u")
+item = ExtResource("2_3xv1v")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_gjc3h")
+
+[node name="interactable_area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="interactable_area"]
+shape = SubResource("CircleShape2D_invb3")
+
+[connection signal="body_entered" from="interactable_area" to="." method="_on_interactable_area_body_entered"]

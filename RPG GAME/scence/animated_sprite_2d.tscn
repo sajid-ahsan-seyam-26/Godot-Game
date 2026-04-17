@@ -1,0 +1,45 @@
+[gd_scene load_steps=7 format=3 uid="uid://bbdifrwaq7cqi"]
+
+[ext_resource type="Texture2D" uid="uid://c5mngn50gsabx" path="res://art/Cute_Fantasy_Free/Animals/Sheep/Sheep.png" id="1_dhx5m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qpowj"]
+atlas = ExtResource("1_dhx5m")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4dsu"]
+atlas = ExtResource("1_dhx5m")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v0vkq"]
+atlas = ExtResource("1_dhx5m")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4cf2b"]
+atlas = ExtResource("1_dhx5m")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y08s6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qpowj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i4dsu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v0vkq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4cf2b")
+}],
+"loop": true,
+"name": &"sheep",
+"speed": 3.0
+}]
+
+[node name="sheep" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_y08s6")
+animation = &"sheep"
+autoplay = "sheep"
+frame_progress = 0.599922
